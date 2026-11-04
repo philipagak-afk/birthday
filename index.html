@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Level Up, Bro! 🎮</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Grid -->
+    <div class="grid"></div>
+
+    <!-- ============================= -->
+    <!-- START SCREEN -->
+    <!-- ============================= -->
+
+    <section class="start-screen" id="startScreen">
+
+        <div class="controller">🎮</div>
+
+        <p class="system-text">
+            SYSTEM ONLINE...
+        </p>
+
+        <h1>
+            PLAYER <span>1</span>
+        </h1>
+
+        <h2>
+            BIRTHDAY LEVEL UP
+        </h2>
+
+        <p class="start-description">
+            A special mission has been unlocked.
+        </p>
+
+        <button id="startBtn">
+            START MISSION ▶
+        </button>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- LEVEL UP SCREEN -->
+    <!-- ============================= -->
+
+    <section class="level-up hidden" id="levelUp">
+
+        <div class="level-content">
+
+            <p class="level-label">
+                LEVEL UP
+            </p>
+
+            <div class="level-number">
+                +1
+            </div>
+
+            <h1>
+                BIRTHDAY
+                <span>UNLOCKED!</span>
+            </h1>
+
+            <div class="xp-bar">
+                <div class="xp-fill"></div>
+            </div>
+
+            <p class="xp-text">
+                XP: 100% COMPLETE
+            </p>
+
+            <div class="cake">
+                🎂
+            </div>
+
+            <button id="continueBtn">
+                CONTINUE →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- MAIN BIRTHDAY -->
+    <!-- ============================= -->
+
+    <main id="mainContent" class="hidden">
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <p class="small-text">
+                PLAYER PROFILE
+            </p>
+
+            <h1>
+                HAPPY BIRTHDAY,
+            </h1>
+
+            <h2>
+                BRO! 🔥
+            </h2>
+
+            <p class="hero-text">
+                Another year. Another level.
+                Another chapter of the journey.
+            </p>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- PLAYER STATS -->
+        <!-- ============================= -->
+
+        <section class="stats-section">
+
+            <h2 class="section-title">
+                PLAYER STATS
+            </h2>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <span>🎮</span>
+                    <h3>EXPERIENCE</h3>
+                    <p>+999 XP</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>💪</span>
+                    <h3>STRENGTH</h3>
+                    <p>MAX LEVEL</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🧠</span>
+                    <h3>WISDOM</h3>
+                    <p>UPGRADING...</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🔥</span>
+                    <h3>VIBE</h3>
+                    <p>LEGENDARY</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- MESSAGE -->
+        <!-- ============================= -->
+
+        <section class="message-section">
+
+            <div class="message-card">
+
+                <span class="message-icon">
+                    🏆
+                </span>
+
+                <h2>
+                    MISSION MESSAGE
+                </h2>
+
+                <p>
+                    Happy Birthday, bro! 🎂🔥
+                </p>
+
+                <p>
+                    Another year has been added to the journey,
+                    and another level has officially been unlocked.
+                </p>
+
+                <p>
+                    I'm genuinely grateful to have you as my brother.
+                    We've had our crazy moments, our arguments,
+                    our laughs and plenty of memories that we'll
+                    probably still be talking about years from now.
+                </p>
+
+                <p>
+                    I pray this new chapter brings you bigger
+                    opportunities, happiness, success, good health
+                    and everything you've been working towards.
+                </p>
+
+                <p>
+                    Keep pushing, keep growing and keep being you.
+                    Your best levels are still ahead. 💯🔥
+                </p>
+
+                <p class="final-message">
+                    Happy Birthday, legend! 👊
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- ACHIEVEMENTS -->
+        <!-- ============================= -->
+
+        <section class="achievements-section">
+
+            <h2 class="section-title">
+                🏆 ACHIEVEMENTS UNLOCKED
+            </h2>
+
+            <div class="achievements">
+
+                <div class="achievement">
+                    <div class="achievement-icon">
+                        👊
+                    </div>
+
+                    <div>
+                        <h3>BEST BROTHER</h3>
+                        <p>
+                            Somehow survived having me as a brother.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="achievement">
+                    <div class="achievement-icon">
+                        😂
+                    </div>
+
+                    <div>
+                        <h3>COMEDY MASTER</h3>
+                        <p>
+                            Has caused more laughs than necessary.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="achievement">
+                    <div class="achievement-icon">
+                        🏆
+                    </div>
+
+                    <div>
+                        <h3>LEVEL SURVIVOR</h3>
+                        <p>
+                            Made it through another year.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="achievement">
+                    <div class="achievement-icon">
+                        🔥
+                    </div>
+
+                    <div>
+                        <h3>LEGEND STATUS</h3>
+                        <p>
+                            Currently operating on legendary mode.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- MEMORIES -->
+        <!-- ============================= -->
+
+        <section class="memories-section">
+
+            <h2 class="section-title">
+                📸 MEMORY LENS
+            </h2>
+
+            <div class="gallery">
+
+                <div class="photo">
+                    <img src="/images/WhatsApp Image 2026-08-25 at 07.01.06.jpeg" alt="Brother memory">
+                    <p>MEMORY_01</p>
+                </div>
+
+                <div class="photo">
+                    <img src="/images/WhatsApp Image 2026-08-25 at 07.06.40.jpeg" alt="Brother memory">
+                    <p>MEMORY_02</p>
+                </div>
+
+                <div class="photo">
+                    <img src="/images/WhatsApp Image 2026-08-25 at 08.30.50.jpeg" alt="Brother memory">
+                    <p>MEMORY_03</p>
+                </div>
+
+                 <div class="photo">
+                    <img src="/images/WhatsApp Image 2026-08-25 at 08.30.51.jpeg" alt="Brother memory">
+                    <p>MEMORY_04</p>
+                </div>
+
+                <div class="photo">
+                    <img src="/images/WhatsApp Image 2026-08-25 at 12.31.12.jpeg" alt="Brother memory">
+                    <p>MEMORY_05</p>
+                </div>
+
+                <div class="photo">
+                    <img src="/images/WhatsApp Image 2026-08-25 at 12.26.14.jpeg" alt="Brother memory">
+                    <p>MEMORY_06</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- FUNNY MEMORIES -->
+        <!-- ============================= -->
+
+        <section class="funny-section">
+
+            <h2 class="section-title">
+                😂 BROTHERHOOD LOG
+            </h2>
+
+            <div class="logs">
+
+                <div class="log">
+    <span>01</span>
+    <p>
+        Remember when we thought we were actually
+        going to behave? Yeah... that didn't last. 😂
+    </p>
+</div>
+
+<div class="log">
+    <span>02</span>
+    <p>
+        Too many inside jokes to explain to anyone else.
+    </p>
+</div>
+
+<div class="log">
+    <span>03</span>
+    <p>
+        Somehow every argument ends with us laughing
+        five minutes later. 😂
+    </p>
+</div>
+
+<div class="log">
+    <span>04</span>
+    <p>
+        Remember all those times we said, "We'll do it
+        tomorrow"? Somehow tomorrow is still loading. 😂
+    </p>
+</div>
+
+<div class="log">
+    <span>05</span>
+    <p>
+        We've had enough random conversations to fill
+        an entire book... and somehow none of them made sense. 😂
+    </p>
+</div>
+
+<div class="log">
+    <span>06</span>
+    <p>
+        From annoying each other for absolutely no reason
+        to having each other's backs when it actually matters. 👊
+    </p>
+</div>
+
+<div class="log">
+    <span>07</span>
+    <p>
+        The number of times we've laughed at something
+        that wasn't even funny should probably remain classified. 🤣
+    </p>
+</div>
+
+<div class="log">
+    <span>08</span>
+    <p>
+        We've had our arguments, but somehow the brotherhood
+        always wins in the end. ❤️‍🔥
+    </p>
+</div>
+
+<div class="log">
+    <span>09</span>
+    <p>
+        Growing up together gave us memories that no one
+        else could possibly understand.
+    </p>
+</div>
+
+<div class="log">
+    <span>10</span>
+    <p>
+        New year unlocked, but unfortunately you're still
+        stuck with me as your brother. 😂🔥
+    </p>
+</div>
+
+</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- FINAL SCREEN -->
+        <!-- ============================= -->
+
+        <section class="final-section">
+
+            <div class="final-content">
+
+                <div class="final-icon">
+                    🎮
+                </div>
+
+                <p>
+                    MISSION COMPLETE
+                </p>
+
+                <h1>
+                    CODED SPECIALLY
+                </h1>
+
+                <h2>
+                    FOR MY BRO ❤️‍🔥
+                </h2>
+
+                <div class="divider"></div>
+
+                <p class="final-note">
+                    Happy Birthday, bro.
+                    Keep leveling up. 🚀
+                </p>
+
+                <p class="signature">
+                     Your brother, with love, respect & a little bit of code. 💻❤️
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Confetti container -->
+    <div id="confettiContainer"></div>
+
+
+    <script src="/javascript/main.js"></script>
+
+</body>
+</html>
