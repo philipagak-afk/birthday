@@ -1,0 +1,826 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --red: #ff2b2b;
+    --orange: #ff7a00;
+    --dark: #080808;
+    --dark-card: #111111;
+    --border: #292929;
+    --white: #ffffff;
+    --gray: #999999;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--dark);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+
+/* ============================= */
+/* BACKGROUND GRID */
+/* ============================= */
+
+.grid {
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        linear-gradient(rgba(255, 43, 43, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 43, 43, 0.04) 1px, transparent 1px);
+
+    background-size: 50px 50px;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* ============================= */
+/* COMMON */
+/* ============================= */
+
+.hidden {
+    display: none !important;
+}
+
+section {
+    position: relative;
+}
+
+button {
+    font-family: "Orbitron", sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    padding: 16px 30px;
+
+    border: 1px solid var(--red);
+
+    background: transparent;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 0 10px rgba(255, 43, 43, 0.2);
+}
+
+button:hover {
+    background: var(--red);
+
+    box-shadow:
+        0 0 25px rgba(255, 43, 43, 0.7);
+
+    transform: translateY(-3px);
+}
+
+
+/* ============================= */
+/* START SCREEN */
+/* ============================= */
+
+.start-screen {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+.controller {
+    font-size: 90px;
+
+    animation: float 2s ease-in-out infinite;
+}
+
+.system-text {
+    font-family: "Orbitron", sans-serif;
+    color: var(--red);
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    margin-top: 20px;
+}
+
+.start-screen h1 {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: clamp(40px, 7vw, 80px);
+
+    margin-top: 15px;
+}
+
+.start-screen h1 span {
+    color: var(--red);
+
+    text-shadow:
+        0 0 20px rgba(255, 43, 43, 0.7);
+}
+
+.start-screen h2 {
+    font-family: "Orbitron", sans-serif;
+
+    color: var(--orange);
+
+    font-size: clamp(20px, 4vw, 35px);
+
+    margin: 10px 0 20px;
+}
+
+.start-description {
+    color: var(--gray);
+
+    margin-bottom: 35px;
+}
+
+
+/* ============================= */
+/* LEVEL UP */
+/* ============================= */
+
+.level-up {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.level-content {
+    width: 90%;
+    max-width: 700px;
+}
+
+.level-label {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 30px;
+
+    color: var(--red);
+
+    letter-spacing: 8px;
+
+    animation: glow 1s infinite alternate;
+}
+
+.level-number {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: clamp(100px, 20vw, 200px);
+
+    font-weight: 900;
+
+    color: white;
+
+    text-shadow:
+        0 0 20px var(--red),
+        0 0 60px rgba(255, 43, 43, 0.6);
+
+    animation: levelPop 1s ease;
+}
+
+.level-content h1 {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: clamp(25px, 5vw, 55px);
+}
+
+.level-content h1 span {
+    color: var(--orange);
+}
+
+.xp-bar {
+    width: 100%;
+    height: 15px;
+
+    border: 1px solid #444;
+
+    margin: 30px 0 10px;
+
+    background: #111;
+}
+
+.xp-fill {
+    height: 100%;
+    width: 0%;
+
+    background: linear-gradient(
+        90deg,
+        var(--red),
+        var(--orange)
+    );
+
+    box-shadow: 0 0 15px var(--red);
+
+    animation: xpFill 2s forwards;
+}
+
+.xp-text {
+    font-family: "Orbitron", sans-serif;
+
+    color: var(--gray);
+
+    font-size: 12px;
+
+    margin-bottom: 20px;
+}
+
+.cake {
+    font-size: 70px;
+
+    margin: 20px;
+
+    animation: bounce 1s infinite;
+}
+
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+
+.hero {
+    min-height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+.small-text {
+    font-family: "Orbitron", sans-serif;
+
+    color: var(--red);
+
+    letter-spacing: 5px;
+
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: clamp(35px, 7vw, 75px);
+
+    margin-top: 20px;
+}
+
+.hero h2 {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: clamp(50px, 10vw, 110px);
+
+    color: var(--red);
+
+    text-shadow:
+        0 0 20px rgba(255, 43, 43, 0.5);
+}
+
+.hero-text {
+    max-width: 600px;
+
+    color: var(--gray);
+
+    margin-top: 20px;
+
+    font-size: 18px;
+}
+
+
+/* ============================= */
+/* SECTIONS */
+/* ============================= */
+
+.stats-section,
+.message-section,
+.achievements-section,
+.memories-section,
+.funny-section {
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 100px 25px;
+}
+
+.section-title {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: clamp(20px, 4vw, 35px);
+
+    margin-bottom: 40px;
+
+    border-left: 4px solid var(--red);
+
+    padding-left: 15px;
+}
+
+
+/* ============================= */
+/* STATS */
+/* ============================= */
+
+.stats-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.stat-card {
+    background: var(--dark-card);
+
+    border: 1px solid var(--border);
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    border-color: var(--red);
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 20px rgba(255, 43, 43, 0.15);
+}
+
+.stat-card span {
+    font-size: 35px;
+}
+
+.stat-card h3 {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 13px;
+
+    margin: 15px 0 10px;
+}
+
+.stat-card p {
+    color: var(--orange);
+
+    font-weight: 600;
+}
+
+
+/* ============================= */
+/* MESSAGE */
+/* ============================= */
+
+.message-card {
+    max-width: 750px;
+
+    margin: auto;
+
+    padding: 50px;
+
+    background: var(--dark-card);
+
+    border: 1px solid var(--border);
+
+    position: relative;
+}
+
+.message-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        var(--red),
+        var(--orange)
+    );
+}
+
+.message-icon {
+    font-size: 50px;
+}
+
+.message-card h2 {
+    font-family: "Orbitron", sans-serif;
+
+    color: var(--red);
+
+    margin: 20px 0 30px;
+}
+
+.message-card p {
+    color: #bbb;
+
+    line-height: 1.9;
+
+    margin-bottom: 20px;
+}
+
+.final-message {
+    color: var(--orange) !important;
+
+    font-weight: 700;
+
+    font-size: 20px;
+}
+
+
+/* ============================= */
+/* ACHIEVEMENTS */
+/* ============================= */
+
+.achievements {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+.achievement {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 25px;
+
+    background: var(--dark-card);
+
+    border: 1px solid var(--border);
+
+    transition: 0.3s;
+}
+
+.achievement:hover {
+    border-color: var(--orange);
+
+    transform: translateX(5px);
+}
+
+.achievement-icon {
+    font-size: 40px;
+}
+
+.achievement h3 {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 15px;
+
+    margin-bottom: 7px;
+}
+
+.achievement p {
+    color: var(--gray);
+
+    font-size: 14px;
+}
+
+
+/* ============================= */
+/* GALLERY */
+/* ============================= */
+
+.gallery {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.photo {
+    background: var(--dark-card);
+
+    border: 1px solid var(--border);
+
+    padding: 10px;
+
+    transition: 0.3s;
+}
+
+.photo:hover {
+    border-color: var(--red);
+
+    transform: scale(1.03);
+}
+
+.photo img {
+    width: 100%;
+
+    height: 300px;
+
+    object-fit: cover;
+
+    display: block;
+
+    filter: grayscale(30%);
+
+    transition: 0.3s;
+}
+
+.photo:hover img {
+    filter: grayscale(0%);
+}
+
+.photo p {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 11px;
+
+    color: var(--red);
+
+    padding: 12px 5px 5px;
+}
+
+
+/* ============================= */
+/* FUNNY LOGS */
+/* ============================= */
+
+.logs {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.log {
+    display: flex;
+
+    gap: 20px;
+
+    padding: 20px;
+
+    background: var(--dark-card);
+
+    border-left: 3px solid var(--orange);
+}
+
+.log span {
+    font-family: "Orbitron", sans-serif;
+
+    color: var(--red);
+
+    font-weight: bold;
+}
+
+.log p {
+    color: #bbb;
+
+    line-height: 1.6;
+}
+
+
+/* ============================= */
+/* FINAL */
+/* ============================= */
+
+.final-section {
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+.final-content {
+    max-width: 800px;
+}
+
+.final-icon {
+    font-size: 80px;
+
+    animation: float 2s infinite;
+}
+
+.final-content > p:first-of-type {
+    font-family: "Orbitron", sans-serif;
+
+    color: var(--red);
+
+    letter-spacing: 5px;
+
+    margin: 20px 0;
+}
+
+.final-content h1 {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: clamp(30px, 6vw, 70px);
+}
+
+.final-content h2 {
+    font-family: "Orbitron", sans-serif;
+
+    font-size: clamp(30px, 6vw, 65px);
+
+    color: var(--orange);
+
+    margin-top: 10px;
+}
+
+.divider {
+    width: 100px;
+
+    height: 3px;
+
+    background: var(--red);
+
+    margin: 30px auto;
+}
+
+.final-note {
+    color: #bbb;
+
+    font-size: 20px;
+
+    margin-bottom: 30px;
+}
+
+.signature {
+    color: var(--gray);
+
+    font-style: italic;
+
+    font-size: 14px;
+}
+
+
+/* ============================= */
+/* CONFETTI */
+/* ============================= */
+
+.confetti {
+    position: fixed;
+
+    width: 10px;
+    height: 10px;
+
+    top: -20px;
+
+    z-index: 9999;
+
+    pointer-events: none;
+}
+
+
+/* ============================= */
+/* ANIMATIONS */
+/* ============================= */
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+@keyframes glow {
+
+    from {
+        text-shadow: 0 0 5px var(--red);
+    }
+
+    to {
+        text-shadow:
+            0 0 20px var(--red),
+            0 0 40px var(--red);
+    }
+}
+
+
+@keyframes levelPop {
+
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+@keyframes xpFill {
+
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+
+@keyframes bounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+
+@media (max-width: 800px) {
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .achievements {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .photo img {
+        height: 350px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .message-card {
+        padding: 30px 20px;
+    }
+
+    .photo img {
+        height: 300px;
+    }
+
+    .hero {
+        min-height: 80vh;
+    }
+}
